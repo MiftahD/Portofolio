@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Muhammad Miftah Darussalam — Software Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <span class="mobile-close" id="mobileClose">✕</span>
+    <a href="#about"          onclick="closeMobile()">About</a>
+    <a href="#skills"         onclick="closeMobile()">Skills</a>
+    <a href="#experience"     onclick="closeMobile()">Experience</a>
+    <a href="#projects"       onclick="closeMobile()">Projects</a>
+    <a href="#certifications" onclick="closeMobile()">Certifications</a>
+    <a href="#contact"        onclick="closeMobile()">Contact</a>
+  </div>
+
+  <nav id="navbar">
+    <div class="nav-logo">MMD<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Open to Work — Available Now
+        </div>
+        <h1 class="hero-name">
+          Muhammad<br><span class="highlight">Miftah</span> Darussalam
+        </h1>
+        <div class="hero-typing">
+          <span class="typed-text" id="typedText"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-desc">
+          Fresh graduate Teknik Informatika dengan spesialisasi Cloud Computing
+          dan pengalaman hands-on di Google Cloud Platform. Tersertifikasi BNSP
+          &amp; DJK ESDM. Siap berkontribusi dalam tim teknologi yang inovatif.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn-primary">Lihat Proyek &rarr;</a>
+          <a href="#contact"  class="btn-outline">Hubungi Saya</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num">3<span>+</span></div>
+            <div class="stat-label">Sertifikasi Resmi</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">30<span>+</span></div>
+            <div class="stat-label">Karya AI Digital</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">3.61</div>
+            <div class="stat-label">IPK Cumlaude</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="reveal">
+          <div class="about-img-wrap">
+            <div class="about-img-box">
+              <img src="Miftah.jpg" alt="Muhammad Miftah Darussalam">
+            </div>
+            <div class="about-img-deco"></div>
+            <div class="about-img-deco2"></div>
+          </div>
+        </div>
+        <div class="reveal about-text">
+          <div class="section-tag">About Me</div>
+          <h2 class="section-title">Siapa Saya?</h2>
+          <div class="section-line"></div>
+          <p>Fresh graduate Teknik Informatika dari Universitas Indo Global Mandiri (IPK 3.61) dengan spesialisasi di Cloud Computing dan pengalaman nyata melalui program Bangkit Academy — program bergengsi kolaborasi Google, GoTo, dan Traveloka.</p>
+          <p>Selama studi, saya aktif bekerja sebagai AI Digital Artist di ArtiSynth dan menyelesaikan capstone project FaceSignify — sistem absensi berbasis pengenalan wajah dengan arsitektur cloud yang saya rancang penuh.</p>
+          <p>Saya percaya bahwa teknologi yang baik lahir dari kolaborasi yang solid dan pemahaman mendalam terhadap masalah nyata.</p>
+          <div class="cert-badges">
+            <span class="cert-badge">&#10003; BNSP Junior Web Developer</span>
+            <span class="cert-badge">&#10003; DJK ESDM Ketenagalistrikan</span>
+            <span class="cert-badge">&#128205; Palembang, Indonesia</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="reveal" style="text-align:center; margin-bottom:0;">
+        <div class="section-tag" style="justify-content:center">Tech Stack</div>
+        <h2 class="section-title">Keahlian Teknis</h2>
+        <div class="section-line" style="margin: 0 auto 3rem;"></div>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-card"><div class="skill-icon">&#128013;</div><div class="skill-name">Python</div><div class="skill-level">Basic</div></div>
+        <div class="skill-card"><div class="skill-icon">&#9729;&#65039;</div><div class="skill-name">Google Cloud</div><div class="skill-level">Intermediate</div></div>
+        <div class="skill-card"><div class="skill-icon">&#9881;&#65039;</div><div class="skill-name">Prompt Engineering</div><div class="skill-level">Intermediate</div></div>
+        <div class="skill-card"><div class="skill-icon">&#129302;</div><div class="skill-name">Machine Learning</div><div class="skill-level">Intermediate</div></div>
+        <div class="skill-card"><div class="skill-icon">&#127LetterN;</div><div class="skill-name">Node.js</div><div class="skill-level">Intermediate</div></div>
+        <div class="skill-card"><div class="skill-icon">&#127760;</div><div class="skill-name">HTML / CSS</div><div class="skill-level">Intermediate</div></div>
+        <div class="skill-card"><div class="skill-icon">&#128451;&#65039;</div><div class="skill-name">Machine Learning </div><div class="skill-level">Basic</div></div>
+        <div class="skill-card"><div class="skill-icon">&#128260;</div><div class="skill-name">Compute Engine</div><div class="skill-level">Intermediate</div></div>
+        <div class="skill-card"><div class="skill-icon">&#127912;</div><div class="skill-name">AI Generatif</div><div class="skill-level">Intermediate</div></div>
+        <div class="skill-card"><div class="skill-icon">&#128202;</div><div class="skill-name">Data Analysis</div><div class="skill-level">Intermediate</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-tag">Career Path</div>
+        <h2 class="section-title">Pengalaman Kerja</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Mar 2025 — Sekarang</div>
+          <div class="timeline-role">Wirausaha Mandiri — Perdagangan Digital</div>
+          <div class="timeline-company">Itemku &amp; Facebook Marketplace · Palembang</div>
+          <ul class="timeline-desc">
+            <li>Mengelola penjualan produk digital (in-game items) secara mandiri di dua platform sekaligus</li>
+            <li>Menangani proses transaksi, negosiasi harga, dan after-sales service secara konsisten</li>
+            <li>Membangun reputasi penjual melalui konsistensi pelayanan lintas platform</li>
+            <li>Aktif mengembangkan kompetensi teknis sambil mencari peluang karir di bidang teknologi</li>
+          </ul>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Sep 2023 — Sept 2025</div>
+          <div class="timeline-role">AI Digital Artist</div>
+          <div class="timeline-company">ArtiSynth · Palembang, Sumatera Selatan</div>
+          <ul class="timeline-desc">
+            <li>Menghasilkan 30+ karya seni digital berkualitas menggunakan AI generatif dengan prompt engineering yang presisi</li>
+            <li>Berkolaborasi dengan tim kreatif dalam mengeksekusi konsep visual sesuai brief klien</li>
+            <li>Mengelola komunikasi klien dari brief hingga finalisasi deliverable secara profesional</li>
+          </ul>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Feb 2024 — Jul 2024</div>
+          <div class="timeline-role">Cloud Computing Intern</div>
+          <div class="timeline-company">Bangkit Academy (Google, GoTo, Traveloka) · Jakarta</div>
+          <ul class="timeline-desc">
+            <li>Mengimplementasikan solusi GCP: Compute Engine, Kubernetes, Cloud Functions, dan BigQuery</li>
+            <li>Berkolaborasi dalam tim lintas disiplin (ML, Mobile Dev, Cloud) untuk membangun solusi end-to-end</li>
+            <li>Meraih sertifikasi Associate Cloud Engineer dari Google Cloud</li>
+            <li>Menerapkan prinsip DevOps dan infrastruktur cloud yang scalable dan efisien</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-tag">Portfolio</div>
+        <h2 class="section-title">Proyek Unggulan</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card featured reveal">
+          <div class="project-top">
+            <div>
+              <div class="project-num">01 — Featured Project</div>
+              <h3 class="project-title">FaceSignify</h3>
+            </div>
+            <span class="project-featured-badge">&#11088; Capstone Project</span>
+          </div>
+          <p class="project-desc">Sistem absensi real-time berbasis pengenalan wajah yang terintegrasi antara modul Cloud Computing, Machine Learning, dan Mobile Application. Dirancang dengan arsitektur cloud yang scalable dan mampu beroperasi dengan downtime minimal.</p>
+          <div class="project-tags">
+            <span class="project-tag">Google Cloud Platform</span>
+            <span class="project-tag">Kubernetes</span>
+            <span class="project-tag">BigQuery</span>
+            <span class="project-tag">TensorFlow</span>
+            <span class="project-tag">React Native</span>
+            <span class="project-tag">Cloud Functions</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link">&#8599; Lihat Detail</a>
+            <a href="#" class="project-link">&#9645; GitHub</a>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <div class="project-num">02</div>
+          <h3 class="project-title">AI Digital Art Collection</h3>
+          <p class="project-desc">30+ karya seni digital menggunakan AI generatif dengan prompt engineering yang presisi untuk kebutuhan visual klien.</p>
+          <div class="project-tags">
+            <span class="project-tag">Stable Diffusion</span>
+            <span class="project-tag">Midjourney</span>
+            <span class="project-tag">Prompt Engineering</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link">&#8599; Lihat Karya</a>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <div class="project-num">03</div>
+          <h3 class="project-title">Bangkit Cloud Capstone</h3>
+          <p class="project-desc">Solusi cloud end-to-end untuk pemecahan masalah nyata dalam program Bangkit Academy dengan berbagai layanan GCP.</p>
+          <div class="project-tags">
+            <span class="project-tag">GCP</span>
+            <span class="project-tag">Cloud Functions</span>
+            <span class="project-tag">Compute Engine</span>
+            <span class="project-tag">BigQuery</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="project-link">&#8599; Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-tag">Credentials</div>
+        <h2 class="section-title">Sertifikasi</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card reveal">
+          <div class="cert-icon">&#127963;&#65039;</div>
+          <div class="cert-issuer">BNSP · Kominfo RI</div>
+          <div class="cert-name">Junior Web Developer</div>
+          <div class="cert-org">Badan Nasional Sertifikasi Profesi — Kementerian Komunikasi Digital RI</div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon">&#9889;</div>
+          <div class="cert-issuer">DJK · ESDM RI</div>
+          <div class="cert-name">Teknisi Instalasi Tenaga Listrik Tegangan Rendah</div>
+          <div class="cert-org">Direktorat Jenderal Ketenagalistrikan — Kementerian ESDM RI</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="reveal" style="text-align:center;">
+        <div class="section-tag" style="justify-content:center">Get In Touch</div>
+        <h2 class="section-title">Hubungi Saya</h2>
+        <div class="section-line" style="margin: 0 auto 3rem;"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="reveal contact-info">
+          <p>Saya terbuka untuk peluang kerja baru, kolaborasi proyek, atau sekadar berdiskusi tentang teknologi. Jangan ragu untuk menghubungi saya!</p>
+          <div class="contact-item">
+            <div class="contact-icon">&#128231;</div>
+            <div class="contact-detail">
+              <small>Email</small>
+              <a href="mailto:miftahdarussalam401@gmail.com">miftahdarussalam401@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">&#128188;</div>
+            <div class="contact-detail">
+              <small>LinkedIn</small>
+              <a href="https://linkedin.com/in/muhammadmiftahdarussalam" target="_blank">muhammad miftah darussalam</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">&#128205;</div>
+            <div class="contact-detail">
+              <small>Lokasi</small>
+              <a href="#">Palembang, Sumatera Selatan</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">&#128241;</div>
+            <div class="contact-detail">
+              <small>WhatsApp</small>
+              <a href="https://wa.me/6289535029527" target="_blank">0895-3502-95277</a>
+            </div>
+          </div>
+        </div>
+        <div class="reveal">
+          <form class="contact-form" onsubmit="handleForm(event)">
+            <div class="form-group">
+              <label>NAMA LENGKAP</label>
+              <input type="text" placeholder="Nama Anda" required/>
+            </div>
+            <div class="form-group">
+              <label>EMAIL</label>
+              <input type="email" placeholder="email@anda.com" required/>
+            </div>
+            <div class="form-group">
+              <label>PESAN</label>
+              <textarea placeholder="Tulis pesan Anda di sini..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit" id="submitBtn">Kirim Pesan &rarr;</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 <span>Muhammad Miftah Darussalam</span> &middot; Dibuat dengan &#10084;&#65039; di Palembang &middot; Software Engineer</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
